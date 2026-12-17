@@ -1,0 +1,72 @@
+relationship 5a307f29-4ae4-5a82-965c-4d00e73da815
+	fromColumn: fact_sales.date_key
+	toColumn: dim_date.date_key
+
+relationship 98fcfd83-ad8d-5eb3-a74c-a599a92f2cab
+	fromColumn: fact_sales.customer_key
+	toColumn: dim_customer.customer_key
+
+relationship 12415708-2cab-5ed5-95e1-663217ab0243
+	fromColumn: fact_sales.geography_key
+	toColumn: dim_geography.geography_key
+
+relationship cd6e9a30-5443-5dba-b2c7-9f407ce1a0cd
+	fromColumn: fact_sales.channel_key
+	toColumn: dim_channel.channel_key
+
+relationship b1739093-ac81-538b-b50a-0af223f62a53
+	fromColumn: fact_sales.carrier_key
+	toColumn: dim_carrier.carrier_key
+
+relationship 0ff791ca-e691-512a-a164-4955da46e8bc
+	fromColumn: fact_order.date_key
+	toColumn: dim_date.date_key
+
+relationship ed557772-e259-50c7-9f45-79002ec33cc2
+	fromColumn: fact_order.customer_key
+	toColumn: dim_customer.customer_key
+
+relationship 61975d64-6796-5d23-9f09-a7714eaa8a63
+	fromColumn: fact_order.geography_key
+	toColumn: dim_geography.geography_key
+
+relationship f45afec9-2285-539f-81e4-de827263a5f4
+	fromColumn: fact_order.channel_key
+	toColumn: dim_channel.channel_key
+
+relationship d87f8f86-b3ce-54f7-b085-40402f1c050b
+	fromColumn: fact_order.carrier_key
+	toColumn: dim_carrier.carrier_key
+
+relationship 187a4a43-5eb9-5bcc-bf02-de21e1294bf9
+	fromColumn: fact_return.date_key
+	toColumn: dim_date.date_key
+
+relationship bb2bbfcd-b542-58f3-a231-65f640bbc405
+	fromColumn: fact_return.customer_key
+	toColumn: dim_customer.customer_key
+
+relationship 255bdb6c-3859-57cc-a882-f6e0278930e8
+	fromColumn: fact_return.geography_key
+	toColumn: dim_geography.geography_key
+
+relationship 07c065e4-3d65-53d0-bd77-deba83cbc78a
+	fromColumn: fact_return.channel_key
+	toColumn: dim_channel.channel_key
+
+relationship 6e81dc70-1908-5f5e-a168-8d22484e6405
+	fromColumn: fact_return.carrier_key
+	toColumn: dim_carrier.carrier_key
+
+relationship caa558d5-717b-5b58-8285-df4ffca62a5f
+	fromColumn: fact_sales.product_key
+	toColumn: dim_product.product_key
+
+relationship 0978b6ed-b2ce-5603-8b05-77933ade34cd
+	fromColumn: fact_return.product_key
+	toColumn: dim_product.product_key
+
+relationship 99e282e4-a895-544c-b383-6a7560904325
+	fromColumn: fact_target.date_key
+	toColumn: dim_date.date_key
+

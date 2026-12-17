@@ -1,0 +1,139 @@
+table dim_date
+	lineageTag: 568baa92-0b7a-5864-be0c-99a7fbd07dc2
+	dataCategory: Time
+
+	column date_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 144326fa-9de2-543a-85a2-c4bf6a3ad177
+		summarizeBy: none
+		sourceColumn: date_key
+
+		annotation SummarizationSetBy = User
+
+	column full_date
+		dataType: dateTime
+		isKey
+		formatString: Short Date
+		lineageTag: 6a772aa6-d8d5-5a67-8e54-6800232d90db
+		summarizeBy: none
+		sourceColumn: full_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column year_no
+		dataType: int64
+		formatString: 0
+		lineageTag: e56ae60f-b86a-5938-879a-08dfe8c9f6b6
+		summarizeBy: none
+		sourceColumn: year_no
+
+		annotation SummarizationSetBy = User
+
+	column quarter_no
+		dataType: int64
+		formatString: 0
+		lineageTag: 49f4acf3-a1b1-54cd-bffb-07cca6a194cc
+		summarizeBy: none
+		sourceColumn: quarter_no
+
+		annotation SummarizationSetBy = User
+
+	column month_no
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 99770123-f529-5d4a-8692-1fdb45df217a
+		summarizeBy: none
+		sourceColumn: month_no
+
+		annotation SummarizationSetBy = User
+
+	column month_name
+		dataType: string
+		lineageTag: 3cc2b8a5-aa47-5503-80f2-1749d27c4373
+		summarizeBy: none
+		sourceColumn: month_name
+		sortByColumn: month_no
+
+		annotation SummarizationSetBy = User
+
+	column month_start
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: 82b304b5-96f7-5d0d-990c-b877e9e31b0c
+		summarizeBy: none
+		sourceColumn: month_start
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column month_index
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: ccdaad28-55ec-5e50-97ad-d6cc1aeee215
+		summarizeBy: none
+		sourceColumn: month_index
+
+		annotation SummarizationSetBy = User
+
+	column day_no
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 7730889f-2976-53da-bdd0-9c708594eeb6
+		summarizeBy: none
+		sourceColumn: day_no
+
+		annotation SummarizationSetBy = User
+
+	column weekday_no
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: eb3e2b24-c0a3-5322-b474-f2079bb55ca8
+		summarizeBy: none
+		sourceColumn: weekday_no
+
+		annotation SummarizationSetBy = User
+
+	column is_weekend
+		dataType: int64
+		formatString: 0
+		lineageTag: 7f4f9d1e-a3b9-5873-a2e9-4eea1b1fb237
+		summarizeBy: none
+		sourceColumn: is_weekend
+
+		annotation SummarizationSetBy = User
+
+	column period_tag
+		dataType: string
+		lineageTag: d7d64408-766d-5c76-856f-9a1055b578bf
+		summarizeBy: none
+		sourceColumn: period_tag
+
+		annotation SummarizationSetBy = User
+
+	column year_month = dim_date[year_no] & "-" & RIGHT ( "0" & dim_date[month_no], 2 )
+		dataType: string
+		lineageTag: 9498d858-e83f-5460-b423-fdbd9d6cf06b
+		summarizeBy: none
+
+		annotation SummarizationSetBy = User
+
+	partition dim_date = m
+		mode: import
+		source =
+				let
+				  Source = Sql.Database(ServerName, DatabaseName),
+				  Data = Source{[Schema = "dw", Item = "dim_date"]}[Data]
+				in
+				  Data
+
+	annotation PBI_ResultType = Table
+

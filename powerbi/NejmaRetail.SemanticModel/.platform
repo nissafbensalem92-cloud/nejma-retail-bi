@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "NejmaRetail"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "5ec49e73-6cd2-54c5-9004-be3fefc1dfc0"
+  }
+}

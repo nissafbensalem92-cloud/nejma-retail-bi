@@ -1,0 +1,32 @@
+table dim_carrier
+	lineageTag: 02fd92ec-62ce-5840-b57c-60dd91f3168e
+
+	column carrier_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 32476c4d-7f2a-57f3-b7aa-75c7c40b8957
+		summarizeBy: none
+		sourceColumn: carrier_key
+
+		annotation SummarizationSetBy = User
+
+	column carrier
+		dataType: string
+		lineageTag: d1a43b15-a43b-557e-bbd9-b768ba030745
+		summarizeBy: none
+		sourceColumn: carrier
+
+		annotation SummarizationSetBy = User
+
+	partition dim_carrier = m
+		mode: import
+		source =
+				let
+				  Source = Sql.Database(ServerName, DatabaseName),
+				  Data = Source{[Schema = "dw", Item = "dim_carrier"]}[Data]
+				in
+				  Data
+
+	annotation PBI_ResultType = Table
+

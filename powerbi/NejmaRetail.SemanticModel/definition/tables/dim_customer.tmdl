@@ -1,0 +1,83 @@
+table dim_customer
+	lineageTag: 81c42a27-336f-53da-9f56-b1c56a856663
+
+	column customer_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: a0a5b68f-6016-57a5-a761-34999051bd76
+		summarizeBy: none
+		sourceColumn: customer_key
+
+		annotation SummarizationSetBy = User
+
+	column customer_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 6028add9-bf37-5e97-8895-ef94a384999c
+		summarizeBy: none
+		sourceColumn: customer_id
+
+		annotation SummarizationSetBy = User
+
+	column customer_type
+		dataType: string
+		lineageTag: f622985b-a493-5a89-83b4-01926205ab7c
+		summarizeBy: none
+		sourceColumn: customer_type
+
+		annotation SummarizationSetBy = User
+
+	column home_governorate
+		dataType: string
+		lineageTag: 2cc5033f-305a-500d-8efb-be8b402a852d
+		summarizeBy: none
+		sourceColumn: home_governorate
+
+		annotation SummarizationSetBy = User
+
+	column signup_date
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		lineageTag: 4ad92873-9993-5bf0-a5aa-1c0955b6d85b
+		summarizeBy: none
+		sourceColumn: signup_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column email_opt_in
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: ac0e8019-005a-5ddf-80c0-47c162e1153b
+		summarizeBy: none
+		sourceColumn: email_opt_in
+
+		annotation SummarizationSetBy = User
+
+	column cohort_month
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: 141ad6e5-b4c7-58f6-99b6-d348d0e90e66
+		summarizeBy: none
+		sourceColumn: cohort_month
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition dim_customer = m
+		mode: import
+		source =
+				let
+				  Source = Sql.Database(ServerName, DatabaseName),
+				  Data = Source{[Schema = "dw", Item = "dim_customer"]}[Data]
+				in
+				  Data
+
+	annotation PBI_ResultType = Table
+

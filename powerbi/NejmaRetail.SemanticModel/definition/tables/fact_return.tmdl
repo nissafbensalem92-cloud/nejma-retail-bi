@@ -1,0 +1,144 @@
+table fact_return
+	lineageTag: f9cbabe9-fe10-5c2f-9c37-ef37f1bca43c
+
+	column return_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: b49823c5-1adb-5bbf-80c6-66a2f62bb18d
+		summarizeBy: none
+		sourceColumn: return_id
+
+		annotation SummarizationSetBy = User
+
+	column order_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 5a0605c7-c671-5cea-912f-fcac90a74493
+		summarizeBy: none
+		sourceColumn: order_id
+
+		annotation SummarizationSetBy = User
+
+	column line_no
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c3c05e0e-4fec-55b4-b016-8dbe54792d78
+		summarizeBy: none
+		sourceColumn: line_no
+
+		annotation SummarizationSetBy = User
+
+	column date_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: f7b9252c-db76-522b-8f1b-fa99ad9f7894
+		summarizeBy: none
+		sourceColumn: date_key
+
+		annotation SummarizationSetBy = User
+
+	column return_date
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		lineageTag: d4d01853-1c52-5fe8-adb5-9b6bf6f7778b
+		summarizeBy: none
+		sourceColumn: return_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column product_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 9bb0bb59-9f87-5dcf-8565-0d506818a610
+		summarizeBy: none
+		sourceColumn: product_key
+
+		annotation SummarizationSetBy = User
+
+	column customer_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 1268e672-815b-5868-afef-2600a33ba9cb
+		summarizeBy: none
+		sourceColumn: customer_key
+
+		annotation SummarizationSetBy = User
+
+	column geography_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: ab25feb0-daa4-584d-bf33-6f4290fcb0a9
+		summarizeBy: none
+		sourceColumn: geography_key
+
+		annotation SummarizationSetBy = User
+
+	column channel_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 03a7916f-4e27-5183-9b08-483eaa35ebe5
+		summarizeBy: none
+		sourceColumn: channel_key
+
+		annotation SummarizationSetBy = User
+
+	column carrier_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 0c2de9a6-53ef-5d13-879d-74305937aa26
+		summarizeBy: none
+		sourceColumn: carrier_key
+
+		annotation SummarizationSetBy = User
+
+	column reason
+		dataType: string
+		lineageTag: 0e4a86b5-d026-50cf-b439-9389ca567b19
+		summarizeBy: none
+		sourceColumn: reason
+
+		annotation SummarizationSetBy = User
+
+	column quantity
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 066cf909-5641-5665-ae3f-d5294cf7bb34
+		summarizeBy: none
+		sourceColumn: quantity
+
+		annotation SummarizationSetBy = User
+
+	column refund_amount
+		dataType: double
+		isHidden
+		formatString: #,0.000
+		lineageTag: a011c714-a086-51fe-9dfc-8ea6f0838cd3
+		summarizeBy: none
+		sourceColumn: refund_amount
+
+		annotation SummarizationSetBy = User
+
+	partition fact_return = m
+		mode: import
+		source =
+				let
+				  Source = Sql.Database(ServerName, DatabaseName),
+				  Data = Source{[Schema = "dw", Item = "fact_return"]}[Data]
+				in
+				  Data
+
+	annotation PBI_ResultType = Table
+

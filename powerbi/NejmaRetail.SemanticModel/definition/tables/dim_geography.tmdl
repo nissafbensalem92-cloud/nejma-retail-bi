@@ -1,0 +1,40 @@
+table dim_geography
+	lineageTag: 5fd4ac39-d600-5e68-af2b-c926d43c2ae3
+
+	column geography_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 587cf008-d2f5-5f0e-b57b-3ba08486bfb1
+		summarizeBy: none
+		sourceColumn: geography_key
+
+		annotation SummarizationSetBy = User
+
+	column governorate
+		dataType: string
+		lineageTag: 2b374627-2df4-5aaa-851a-64738e815b15
+		summarizeBy: none
+		sourceColumn: governorate
+
+		annotation SummarizationSetBy = User
+
+	column region
+		dataType: string
+		lineageTag: 43a0f067-f99c-58e0-af33-9b22f701c812
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = User
+
+	partition dim_geography = m
+		mode: import
+		source =
+				let
+				  Source = Sql.Database(ServerName, DatabaseName),
+				  Data = Source{[Schema = "dw", Item = "dim_geography"]}[Data]
+				in
+				  Data
+
+	annotation PBI_ResultType = Table
+

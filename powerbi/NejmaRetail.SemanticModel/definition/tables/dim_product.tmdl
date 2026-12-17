@@ -1,0 +1,78 @@
+table dim_product
+	lineageTag: ada3baa4-9663-5662-ba4b-aaa7f797e8fb
+
+	column product_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c215a260-d3dd-5fde-9810-82b504cdc2cc
+		summarizeBy: none
+		sourceColumn: product_key
+
+		annotation SummarizationSetBy = User
+
+	column product_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 5128d64f-69ad-5fb0-a5ad-ac4e652c412a
+		summarizeBy: none
+		sourceColumn: product_id
+
+		annotation SummarizationSetBy = User
+
+	column product_name
+		dataType: string
+		lineageTag: 0b3d1a83-7f5c-5542-84ac-52068bd4b73d
+		summarizeBy: none
+		sourceColumn: product_name
+
+		annotation SummarizationSetBy = User
+
+	column category
+		dataType: string
+		lineageTag: e28d71bf-b0f5-5388-872a-c40335385739
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = User
+
+	column subcategory
+		dataType: string
+		lineageTag: a3515f81-b41d-5e8a-ab1a-4de191edd851
+		summarizeBy: none
+		sourceColumn: subcategory
+
+		annotation SummarizationSetBy = User
+
+	column unit_cost
+		dataType: double
+		isHidden
+		formatString: #,0.000
+		lineageTag: 10df97e6-588f-5a01-9fb7-5d7e6c7e22a4
+		summarizeBy: none
+		sourceColumn: unit_cost
+
+		annotation SummarizationSetBy = User
+
+	column list_price
+		dataType: double
+		isHidden
+		formatString: #,0.000
+		lineageTag: a9e341bf-dc78-50ff-9ea7-678711bff8ca
+		summarizeBy: none
+		sourceColumn: list_price
+
+		annotation SummarizationSetBy = User
+
+	partition dim_product = m
+		mode: import
+		source =
+				let
+				  Source = Sql.Database(ServerName, DatabaseName),
+				  Data = Source{[Schema = "dw", Item = "dim_product"]}[Data]
+				in
+				  Data
+
+	annotation PBI_ResultType = Table
+

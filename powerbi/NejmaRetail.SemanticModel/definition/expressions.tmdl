@@ -1,0 +1,10 @@
+expression ServerName = "localhost\SQLEXPRESS" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 899218a9-bc38-5b02-8f60-ca1d0dcdd97a
+
+	annotation PBI_ResultType = Text
+
+expression DatabaseName = "NejmaRetail" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 289a53c7-5cb4-58d0-b9af-8222b673d170
+
+	annotation PBI_ResultType = Text
+

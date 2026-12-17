@@ -1,0 +1,32 @@
+table dim_channel
+	lineageTag: 9912b565-213f-5010-bb17-bf2abdf4ff2e
+
+	column channel_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 3e40abb2-e231-522a-84c0-4ba936c57fd7
+		summarizeBy: none
+		sourceColumn: channel_key
+
+		annotation SummarizationSetBy = User
+
+	column channel
+		dataType: string
+		lineageTag: 9438cc9f-deeb-5ace-891c-665342a7dd32
+		summarizeBy: none
+		sourceColumn: channel
+
+		annotation SummarizationSetBy = User
+
+	partition dim_channel = m
+		mode: import
+		source =
+				let
+				  Source = Sql.Database(ServerName, DatabaseName),
+				  Data = Source{[Schema = "dw", Item = "dim_channel"]}[Data]
+				in
+				  Data
+
+	annotation PBI_ResultType = Table
+

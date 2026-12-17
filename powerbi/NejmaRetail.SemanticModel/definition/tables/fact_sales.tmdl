@@ -1,0 +1,174 @@
+table fact_sales
+	lineageTag: 6680ab62-44c1-5b1e-a9e0-815c4de59f69
+
+	column order_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 6b40f71c-4143-5362-bdb8-e65445b14d08
+		summarizeBy: none
+		sourceColumn: order_id
+
+		annotation SummarizationSetBy = User
+
+	column line_no
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: ddcda201-6d62-5198-a0a5-d6a948433d43
+		summarizeBy: none
+		sourceColumn: line_no
+
+		annotation SummarizationSetBy = User
+
+	column date_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 3e2780dc-f74d-5b35-9801-72f82cf786d1
+		summarizeBy: none
+		sourceColumn: date_key
+
+		annotation SummarizationSetBy = User
+
+	column customer_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: fed4c144-5657-5ebe-9b1a-12faeea7ec20
+		summarizeBy: none
+		sourceColumn: customer_key
+
+		annotation SummarizationSetBy = User
+
+	column product_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 2d530da3-12c5-5824-b6f8-282294717140
+		summarizeBy: none
+		sourceColumn: product_key
+
+		annotation SummarizationSetBy = User
+
+	column geography_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 6cf2fb59-6962-5467-9d25-ea94729e91d4
+		summarizeBy: none
+		sourceColumn: geography_key
+
+		annotation SummarizationSetBy = User
+
+	column channel_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 05643aff-5743-5f54-b543-174053fc1669
+		summarizeBy: none
+		sourceColumn: channel_key
+
+		annotation SummarizationSetBy = User
+
+	column carrier_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 2db961d3-c9a2-5340-8a27-29deb3c56233
+		summarizeBy: none
+		sourceColumn: carrier_key
+
+		annotation SummarizationSetBy = User
+
+	column quantity
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: b832af38-54e7-5e13-ae81-1dfb7c0421b1
+		summarizeBy: none
+		sourceColumn: quantity
+
+		annotation SummarizationSetBy = User
+
+	column unit_price
+		dataType: double
+		isHidden
+		formatString: #,0.000
+		lineageTag: 12e4fd21-f11e-544e-b2a6-de2d3e33c1c0
+		summarizeBy: none
+		sourceColumn: unit_price
+
+		annotation SummarizationSetBy = User
+
+	column discount_pct
+		dataType: double
+		isHidden
+		formatString: #,0.000
+		lineageTag: e8d7c53d-acc6-563f-89e0-5ca414089ef3
+		summarizeBy: none
+		sourceColumn: discount_pct
+
+		annotation SummarizationSetBy = User
+
+	column gross_amount
+		dataType: double
+		isHidden
+		formatString: #,0.000
+		lineageTag: 7e6c779a-a9be-531f-870f-d22659a5c777
+		summarizeBy: none
+		sourceColumn: gross_amount
+
+		annotation SummarizationSetBy = User
+
+	column discount_amount
+		dataType: double
+		isHidden
+		formatString: #,0.000
+		lineageTag: fd1a7a7e-ed46-50ff-99cd-eef03b5b052f
+		summarizeBy: none
+		sourceColumn: discount_amount
+
+		annotation SummarizationSetBy = User
+
+	column net_amount
+		dataType: double
+		isHidden
+		formatString: #,0.000
+		lineageTag: 35341058-e4c5-59ab-be65-cafa772dda16
+		summarizeBy: none
+		sourceColumn: net_amount
+
+		annotation SummarizationSetBy = User
+
+	column cost_amount
+		dataType: double
+		isHidden
+		formatString: #,0.000
+		lineageTag: 6f947de7-5834-5538-8fde-026d4cbd4064
+		summarizeBy: none
+		sourceColumn: cost_amount
+
+		annotation SummarizationSetBy = User
+
+	column margin_amount
+		dataType: double
+		isHidden
+		formatString: #,0.000
+		lineageTag: 7450ccca-6eca-5d21-8d79-811f58b59a25
+		summarizeBy: none
+		sourceColumn: margin_amount
+
+		annotation SummarizationSetBy = User
+
+	partition fact_sales = m
+		mode: import
+		source =
+				let
+				  Source = Sql.Database(ServerName, DatabaseName),
+				  Data = Source{[Schema = "dw", Item = "fact_sales"]}[Data]
+				in
+				  Data
+
+	annotation PBI_ResultType = Table
+

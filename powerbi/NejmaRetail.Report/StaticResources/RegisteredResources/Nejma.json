@@ -1,0 +1,17 @@
+{
+  "name": "Nejma",
+  "dataColors": [
+    "#1E1C1A",
+    "#A3123C",
+    "#8A8378",
+    "#C9BFAE",
+    "#5F5A53",
+    "#D98A9E"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1E1C1A",
+  "tableAccent": "#A3123C",
+  "good": "#3F6B4F",
+  "bad": "#A3123C",
+  "neutral": "#8A8378"
+}

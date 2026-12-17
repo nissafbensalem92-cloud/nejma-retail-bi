@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "5cdbdf6c31335221badb",
+  "displayName": "Margin and campaign",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280
+}

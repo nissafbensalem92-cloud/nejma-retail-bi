@@ -1,0 +1,156 @@
+table fact_order
+	lineageTag: 1bf3e217-7f25-56b1-bb82-e590b49b9cd7
+
+	column order_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: fb6703ae-cb0a-5bd7-bade-1b85bdddbe89
+		summarizeBy: none
+		sourceColumn: order_id
+
+		annotation SummarizationSetBy = User
+
+	column date_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 0f7c1dbf-0a33-5d57-bf82-c00a73af6fc8
+		summarizeBy: none
+		sourceColumn: date_key
+
+		annotation SummarizationSetBy = User
+
+	column customer_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c8d731ff-1482-5bae-8412-5057fc422080
+		summarizeBy: none
+		sourceColumn: customer_key
+
+		annotation SummarizationSetBy = User
+
+	column geography_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 64180741-7e6e-56e4-99c5-6079a8ba62cc
+		summarizeBy: none
+		sourceColumn: geography_key
+
+		annotation SummarizationSetBy = User
+
+	column channel_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: b6cb0cee-283a-568f-92ba-662988e3cc2c
+		summarizeBy: none
+		sourceColumn: channel_key
+
+		annotation SummarizationSetBy = User
+
+	column carrier_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: af56e99c-1fa8-55ad-a470-48c4b293bbaa
+		summarizeBy: none
+		sourceColumn: carrier_key
+
+		annotation SummarizationSetBy = User
+
+	column payment_method
+		dataType: string
+		lineageTag: 319a8bfa-65a6-5f0a-a538-3dae70860a0a
+		summarizeBy: none
+		sourceColumn: payment_method
+
+		annotation SummarizationSetBy = User
+
+	column is_completed
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: a8dfc726-a5a2-5d6f-b3fe-ba4e341dea20
+		summarizeBy: none
+		sourceColumn: is_completed
+
+		annotation SummarizationSetBy = User
+
+	column order_sequence
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: cc9c46a6-bafe-5b4f-be48-2232c7804399
+		summarizeBy: none
+		sourceColumn: order_sequence
+
+		annotation SummarizationSetBy = User
+
+	column promised_date
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		lineageTag: 082733e5-0a70-588f-a285-a4c7a6867722
+		summarizeBy: none
+		sourceColumn: promised_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column delivered_date
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		lineageTag: 7db88cb2-1f17-5e39-aa86-ce5116a08451
+		summarizeBy: none
+		sourceColumn: delivered_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column days_late
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 1f908229-4a33-56b6-9f08-a5cd54a2f742
+		summarizeBy: none
+		sourceColumn: days_late
+
+		annotation SummarizationSetBy = User
+
+	column is_on_time
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: e3bded5e-826b-5d90-8d38-6f1acdaa383a
+		summarizeBy: none
+		sourceColumn: is_on_time
+
+		annotation SummarizationSetBy = User
+
+	column shipping_cost
+		dataType: double
+		isHidden
+		formatString: #,0.000
+		lineageTag: 2e9eccbf-3a71-536e-bd60-ba2cc9b909d9
+		summarizeBy: none
+		sourceColumn: shipping_cost
+
+		annotation SummarizationSetBy = User
+
+	partition fact_order = m
+		mode: import
+		source =
+				let
+				  Source = Sql.Database(ServerName, DatabaseName),
+				  Data = Source{[Schema = "dw", Item = "fact_order"]}[Data]
+				in
+				  Data
+
+	annotation PBI_ResultType = Table
+

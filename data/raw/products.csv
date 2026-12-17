@@ -1,0 +1,121 @@
+product_id;product_name;category;subcategory;unit_cost;list_price
+1001;Dining table Jasmin;Furniture;Tables;429.544;664.900
+1002;Dresser Yasmine;Furniture;Bedroom;257.110;429.900
+1003;Dining chair Cirta;Furniture;Chairs;142.815;294.900
+1004;Three-seat sofa Olive;Furniture;Sofas;742.061;1219.900
+1005;Two-seat sofa Azur;Furniture;Sofas;596.858;1034.900
+1006;Armchair Sahel;Furniture;Chairs;243.804;419.900
+1007;Dresser Medina;Furniture;Bedroom;261.946;419.900
+1008;Side table Cirta;Furniture;Tables;217.134;349.900
+1009;Wardrobe Azur;Furniture;Bedroom;626.774;1074.900
+1010;Side table Medina;Furniture;Tables;195.990;354.900
+1011;Banquette Cirta;Furniture;Sofas;254.196;429.900
+1012;Stool Yasmine;Furniture;Chairs;110.110;189.900
+1013;Banquette Olive;Furniture;Sofas;284.496;459.900
+1014;Bedside table Yasmine;Furniture;Bedroom;125.701;229.900
+1015;Banquette Sahel;Furniture;Sofas;348.299;574.900
+1016;Bench Olive;Furniture;Chairs;199.916;359.900
+1017;Banquette Zarzis;Furniture;Sofas;339.138;654.900
+1018;Dining table Yasmine;Furniture;Tables;411.009;744.900
+1019;Dining table Medina;Furniture;Tables;449.002;729.900
+1020;Coffee table Sahel;Furniture;Tables;221.899;364.900
+1021;Dining chair Zarzis;Furniture;Chairs;175.281;314.900
+1022;Bed frame Olive;Furniture;Bedroom;647.796;1029.900
+1023;Armchair Jasmin;Furniture;Chairs;214.168;364.900
+1024;Bedside table Azur;Furniture;Bedroom;121.236;194.900
+1025;Table lamp Azur;Lighting;Lamps;34.233;59.900
+1026;Wall lamp Yasmine;Lighting;Lamps;29.159;54.900
+1027;Table lamp Sahel;Lighting;Lamps;66.787;104.900
+1028;Chandelier Yasmine;Lighting;Ceiling lights;184.309;299.900
+1029;Table lamp Zarzis;Lighting;Lamps;52.571;104.900
+1030;Chandelier Azur;Lighting;Ceiling lights;161.134;279.900
+1031;Ceiling lamp Yasmine;Lighting;Ceiling lights;50.778;104.900
+1032;Ceiling lamp Zarzis;Lighting;Ceiling lights;66.069;124.900
+1033;Floor lamp Cirta;Lighting;Lamps;90.004;189.900
+1034;Pendant light Olive;Lighting;Ceiling lights;67.467;134.900
+1035;Pendant light Sahel;Lighting;Ceiling lights;81.604;159.900
+1036;Pendant light Zarzis;Lighting;Ceiling lights;98.200;169.900
+1037;Wall lamp Medina;Lighting;Lamps;26.572;44.900
+1038;Table lamp Medina;Lighting;Lamps;49.916;94.900
+1039;Chandelier Olive;Lighting;Ceiling lights;172.687;294.900
+1040;Pendant light Medina;Lighting;Ceiling lights;72.737;129.900
+1041;Wall lamp Olive;Lighting;Lamps;25.528;44.900
+1042;Table lamp Cirta;Lighting;Lamps;34.666;69.900
+1043;Kettle Zarzis;Kitchen;Small appliances;48.296;84.900
+1044;Tea glass set Azur;Kitchen;Tableware;16.152;24.900
+1045;Kettle Medina;Kitchen;Small appliances;29.238;49.900
+1046;Tea glass set Medina;Kitchen;Tableware;14.586;24.900
+1047;Couscous pot Cirta;Kitchen;Cookware;66.711;109.900
+1048;Coffee maker Azur;Kitchen;Small appliances;81.150;119.900
+1049;Frying pan Zarzis;Kitchen;Cookware;17.437;29.900
+1050;Coffee maker Olive;Kitchen;Small appliances;81.522;134.900
+1051;Serving bowl Cirta;Kitchen;Tableware;12.162;19.900
+1052;Couscous pot Medina;Kitchen;Cookware;60.071;109.900
+1053;Couscous pot Zarzis;Kitchen;Cookware;64.902;109.900
+1054;Plate set Yasmine;Kitchen;Tableware;23.239;39.900
+1055;Serving bowl Medina;Kitchen;Tableware;11.574;19.900
+1056;Serving bowl Olive;Kitchen;Tableware;11.854;19.900
+1057;Saucepan set Yasmine;Kitchen;Cookware;107.892;174.900
+1058;Kettle Yasmine;Kitchen;Small appliances;41.171;69.900
+1059;Serving bowl Sahel;Kitchen;Tableware;12.630;19.900
+1060;Kettle Azur;Kitchen;Small appliances;22.522;39.900
+1061;Tagine Yasmine;Kitchen;Cookware;19.685;34.900
+1062;Saucepan set Olive;Kitchen;Cookware;81.287;144.900
+1063;Plate set Cirta;Kitchen;Tableware;20.737;34.900
+1064;Tea glass set Yasmine;Kitchen;Tableware;12.769;24.900
+1065;Saucepan set Zarzis;Kitchen;Cookware;98.286;174.900
+1066;Tagine Olive;Kitchen;Cookware;15.535;29.900
+1067;Kettle Olive;Kitchen;Small appliances;40.345;64.900
+1068;Kettle Jasmin;Kitchen;Small appliances;25.175;44.900
+1069;Blackout curtain Medina;Textiles;Curtains;74.856;159.900
+1070;Kilim rug Medina;Textiles;Rugs;124.091;259.900
+1071;Sheet set Azur;Textiles;Bed linen;12.272;24.900
+1072;Kilim rug Azur;Textiles;Rugs;114.898;254.900
+1073;Linen curtain Medina;Textiles;Curtains;47.244;89.900
+1074;Blanket Sahel;Textiles;Bed linen;31.851;64.900
+1075;Blackout curtain Cirta;Textiles;Curtains;53.571;114.900
+1076;Wool rug Yasmine;Textiles;Rugs;199.475;364.900
+1077;Blanket Cirta;Textiles;Bed linen;30.960;59.900
+1078;Blanket Zarzis;Textiles;Bed linen;38.058;74.900
+1079;Sheet set Sahel;Textiles;Bed linen;14.977;29.900
+1080;Runner Jasmin;Textiles;Rugs;105.130;199.900
+1081;Linen curtain Cirta;Textiles;Curtains;43.140;79.900
+1082;Duvet cover Jasmin;Textiles;Bed linen;21.627;44.900
+1083;Linen curtain Sahel;Textiles;Curtains;52.857;104.900
+1084;Kilim rug Yasmine;Textiles;Rugs;174.042;324.900
+1085;Blanket Azur;Textiles;Bed linen;21.689;44.900
+1086;Wool rug Azur;Textiles;Rugs;136.629;329.900
+1087;Sheet set Olive;Textiles;Bed linen;13.116;24.900
+1088;Kilim rug Olive;Textiles;Rugs;118.850;279.900
+1089;Blackout curtain Jasmin;Textiles;Curtains;72.029;149.900
+1090;Blackout curtain Yasmine;Textiles;Curtains;89.204;169.900
+1091;Framed print Olive;Decor;Wall art;16.270;29.900
+1092;Wall clock Cirta;Decor;Wall art;20.455;44.900
+1093;Round mirror Sahel;Decor;Mirrors;51.993;124.900
+1094;Framed print Yasmine;Decor;Wall art;16.026;34.900
+1095;Vase Medina;Decor;Ceramics;12.560;24.900
+1096;Candle holder Yasmine;Decor;Ceramics;6.430;14.900
+1097;Round mirror Jasmin;Decor;Mirrors;28.249;64.900
+1098;Round mirror Olive;Decor;Mirrors;33.917;69.900
+1099;Decorative plate Azur;Decor;Ceramics;6.586;14.900
+1100;Round mirror Yasmine;Decor;Mirrors;63.521;134.900
+1101;Round mirror Zarzis;Decor;Mirrors;78.243;164.900
+1102;Wall clock Azur;Decor;Wall art;16.302;34.900
+1103;Wall mirror Yasmine;Decor;Mirrors;75.535;189.900
+1104;Decorative plate Olive;Decor;Ceramics;9.452;19.900
+1105;Vase Sahel;Decor;Ceramics;11.683;24.900
+1106;Vase Zarzis;Decor;Ceramics;12.579;24.900
+1107;Wall clock Medina;Decor;Wall art;26.329;59.900
+1108;Framed print Medina;Decor;Wall art;10.795;24.900
+1109;Shelving unit Zarzis;Storage;Shelving;71.814;164.900
+1110;Wall shelf Sahel;Storage;Shelving;58.553;99.900
+1111;Wall shelf Azur;Storage;Shelving;33.202;69.900
+1112;Palm basket Cirta;Storage;Baskets;8.110;14.900
+1113;Laundry basket Yasmine;Storage;Baskets;30.362;54.900
+1114;Shelving unit Azur;Storage;Shelving;72.673;149.900
+1115;Wall shelf Zarzis;Storage;Shelving;57.009;109.900
+1116;Palm basket Olive;Storage;Baskets;8.727;14.900
+1117;Wall shelf Jasmin;Storage;Shelving;51.965;94.900
+1118;Laundry basket Zarzis;Storage;Baskets;30.796;54.900
+1119;Palm basket Zarzis;Storage;Baskets;14.464;24.900
+1120;Laundry basket Olive;Storage;Baskets;21.238;39.900

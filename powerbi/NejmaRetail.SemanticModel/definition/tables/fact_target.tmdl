@@ -1,0 +1,43 @@
+table fact_target
+	lineageTag: aa3cf9ff-64e1-58e9-9063-24ee25c26dda
+
+	column date_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 3d38e371-c10b-509d-a79f-56ec8d79b26f
+		summarizeBy: none
+		sourceColumn: date_key
+
+		annotation SummarizationSetBy = User
+
+	column category
+		dataType: string
+		isHidden
+		lineageTag: 4941c688-a63a-5846-baf2-a8dfbd5aaf58
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = User
+
+	column revenue_target
+		dataType: double
+		isHidden
+		formatString: #,0.000
+		lineageTag: 0e2c1f3d-0646-5e3f-a109-2763afe03546
+		summarizeBy: none
+		sourceColumn: revenue_target
+
+		annotation SummarizationSetBy = User
+
+	partition fact_target = m
+		mode: import
+		source =
+				let
+				  Source = Sql.Database(ServerName, DatabaseName),
+				  Data = Source{[Schema = "dw", Item = "fact_target"]}[Data]
+				in
+				  Data
+
+	annotation PBI_ResultType = Table
+

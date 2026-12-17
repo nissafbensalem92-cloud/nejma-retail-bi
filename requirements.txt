@@ -1,0 +1,4 @@
+duckdb
+sqlglot
+pandas
+numpy
